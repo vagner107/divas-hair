@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Studio Diva's Hair · Salão de beleza em Indaiatuba</title>
+<meta name="description" content="Corte, hidratação e matização em Indaiatuba. Primeiro eu escuto o seu pedido.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#efeeed">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Studio Diva's Hair · Primeiro, eu escuto">
+<meta property="og:description" content="Corte, hidratação e matização em Indaiatuba. Primeiro eu escuto o seu pedido.">
+<meta property="og:image" content="og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A vitrine do Studio Diva's Hair: retratos em preto e branco de um homem e de uma mulher de cabelo ondulado, e o nome em letra de assinatura sobre o vidro">
+<meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="fontes/fontes-embutidas.css">
+<link rel="preload" as="image" type="image/avif" imagesrcset="img/abertura-480.avif 480w, img/abertura-780.avif 780w, img/abertura-1100.avif 810w" imagesizes="(min-width: 48rem) min(52vw, 100vh), 100vw" fetchpriority="high">
+<style id="css">
+
+:root {
+--fundo: #efeeed; --fundo-2: #e3e1df; --fundo-3: #e8908b; --rodape: #0c0b0b;
+--tinta: #121110; --apagado: #57524f; --acento: #e8908b; --sobre-acento: #121110; --acento-texto: #a34a47;
+--linha: rgba(18,17,16,.22);
+--display: "Pinyon Script", cursive;
+--texto: "Albert Sans", Arial, sans-serif;
+--peso-display: 400;
+--borda: clamp(1.25rem, 5vw, 4rem); --suave: cubic-bezier(.2, .7, .2, 1); --barra-h: 4.5rem;
+--ink: #121110; --papel: #f3f0ee; --salmao: #e8908b; --salmao-texto: #a34a47; --cinza: #b9b2ae; --cinza-vidro: #2a2927;
+}
+/* Caixa de peças · beleza. Extraída das páginas aprovadas (Adriana Matos, Calli,
+   Karoline, Bruna Gonzaga) com as correções das devoluções já dentro:
+   - texto da primeira tela com folga à direita para a bolinha (Calli v1);
+   - rodapé com folga embaixo para a barra fixa não cobrir a assinatura (Delicasse v1);
+   - título da abertura nunca sobre a foto (Karoline v1);
+   - linha do título com folga para descendentes (Dayane v1).
+   O que muda por cliente vem do conteudo.json (tokens) e do extra.css. */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; background: var(--fundo); }
+body { margin: 0; background: var(--fundo); color: var(--tinta); font-family: var(--texto); font-size: 1.0625rem; line-height: 1.55; }
+img, svg { max-width: 100%; }
+img { display: block; height: auto; }
+h1, h2, h3, p, ul, figure, blockquote { margin: 0; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--acento); outline-offset: 3px; border-radius: 2px; }
+.nobr { white-space: nowrap; }
+em { font-style: normal; color: var(--acento); }
+
+.botao {
+  display: inline-flex; align-items: center; justify-content: center; gap: .6rem;
+  min-height: 3.25rem; padding: .85rem 1.6rem;
+  background: var(--acento); color: var(--sobre-acento);
+  font: 600 1.0625rem/1.2 var(--texto); letter-spacing: .01em; text-decoration: none;
+  border-radius: var(--raio-botao, 999px);
+  transition: transform .25s var(--suave), filter .25s var(--suave);
+}
+.botao svg { width: 1.25rem; height: 1.25rem; flex: none; }
+.botao:hover { filter: brightness(1.06); }
+.botao:active { transform: scale(.96); filter: brightness(1.1); }
+.rotulo { font: 600 .8125rem/1.3 var(--texto); letter-spacing: .16em; text-transform: uppercase; color: var(--acento-texto, var(--acento)); }
+h1 { font: var(--peso-display, 400) clamp(2.75rem, 11vw, 6.5rem)/1.04 var(--display); letter-spacing: -.005em; padding-bottom: .06em; }
+h1 > span { display: block; }
+h2 { font: var(--peso-display, 400) clamp(2.3rem, 8.5vw, 4.25rem)/1.06 var(--display); padding-bottom: .04em; text-wrap: balance; }
+
+/* ---------- abertura ---------- */
+.abertura { position: relative; overflow-x: clip; padding-bottom: 2.5rem; }
+.abertura .foto { position: relative; }
+.abertura .foto picture { display: block; overflow: hidden; }
+.abertura .foto img { width: 100%; height: 100%; object-fit: cover; }
+.abertura .texto { padding: 1.25rem var(--borda) 0; }
+.marca { margin-top: .35rem; font: var(--peso-display, 400) clamp(1.75rem, 7.4vw, 2.6rem)/1.08 var(--display); }
+.marca svg, .marca img { height: 1.6em; width: auto; }
+.abertura h1 { margin-top: .5rem; }
+.abertura .botao { margin-top: 1.25rem; }
+.quem { margin-top: 1.4rem; max-width: 30rem; color: var(--apagado); }
+.quem strong { color: var(--tinta); font-weight: 600; }
+.prova { margin-top: .9rem; font-size: .9375rem; color: var(--apagado); }
+.prova b { color: var(--tinta); font-weight: 600; }
+.prova .estrelas { color: var(--acento-texto, var(--acento)); letter-spacing: .1em; }
+@media (max-width: 47.99rem) { .abertura .texto > p:not(.marca) { padding-right: 4.75rem; } }
+/* risco: o elemento-assinatura em SVG (traço que se desenha) */
+.risco { position: absolute; pointer-events: none; overflow: visible; }
+.risco path { fill: none; stroke: var(--acento); stroke-width: var(--risco-largura, 1.5); stroke-linecap: round; stroke-linejoin: round; }
+
+/* variante "lado": foto quadrada no celular; à esquerda no computador */
+.abertura--lado .foto { width: 100%; aspect-ratio: 1; }
+.abertura--lado .foto picture { height: 100%; }
+@media (min-width: 48rem) {
+  .abertura--lado { --f: min(52vw, 100svh); display: grid; grid-template-columns: var(--f) minmax(0, 1fr); column-gap: calc(var(--f) * .12); padding-bottom: 0; min-height: var(--f); }
+  .abertura--lado .foto { width: var(--f); }
+  .abertura--lado .texto { padding: calc(var(--f) * .22) var(--borda) 3rem 0; }
+  .abertura--lado h1 { font-size: clamp(2.75rem, 5.6vw, 6.5rem); }
+}
+/* variante "arco": foto num arco, texto do lado; título sempre fora da foto */
+.abertura--arco { padding-top: clamp(1.5rem, 5vw, 3rem); }
+.abertura--arco .foto { width: min(78vw, 24rem); margin: 0 auto; aspect-ratio: 4 / 5; }
+.abertura--arco .foto picture { height: 100%; border-radius: 999px 999px var(--raio-foto, 4px) var(--raio-foto, 4px); }
+.abertura--arco .foto::before { content: ""; position: absolute; inset: -.55rem; border: 1px solid var(--acento); border-radius: 999px 999px calc(var(--raio-foto, 4px) + .55rem) calc(var(--raio-foto, 4px) + .55rem); opacity: .7; }
+@media (min-width: 48rem) {
+  .abertura--arco { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); align-items: center; gap: clamp(2rem, 5vw, 5rem); max-width: 80rem; margin: 0 auto; padding: clamp(2rem, 5vw, 4rem) var(--borda) clamp(3rem, 6vw, 5rem); }
+  .abertura--arco .texto { padding: 0; order: -1; }
+  .abertura--arco .foto { width: min(100%, 30rem); }
+  .abertura--arco h1 { font-size: clamp(2.75rem, 5.4vw, 6rem); }
+}
+
+/* ---------- vitrine ---------- */
+.vitrine { background: var(--fundo-2); padding: clamp(3.5rem, 9vw, 7rem) var(--borda) clamp(3rem, 6vw, 4.5rem); }
+.vitrine-topo { max-width: 75rem; margin: 0 auto; }
+.vitrine-topo p { margin-top: .9rem; max-width: 34rem; color: var(--apagado); }
+.servicos { list-style: none; padding: 0; margin-top: 1.25rem; display: flex; flex-wrap: wrap; gap: .5rem; max-width: 46rem; }
+.servicos li { padding: .4rem .9rem; border: 1px solid var(--linha); border-radius: 999px; font-size: .9375rem; line-height: 1.35; }
+.servicos li small { color: var(--apagado); font-size: .875rem; }
+.galeria { max-width: 75rem; margin: 2.25rem auto 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .625rem; }
+.galeria figure { position: relative; overflow: hidden; border-radius: var(--raio-foto, 4px); background: var(--fundo); }
+.galeria picture, .galeria img { width: 100%; height: 100%; }
+.galeria img { aspect-ratio: var(--proporcao-galeria, 4 / 5); object-fit: cover; }
+.galeria figcaption {
+  position: absolute; left: .5rem; bottom: .5rem; max-width: calc(100% - 1rem);
+  padding: .3rem .65rem; border-radius: 999px; background: var(--fundo);
+  font: 600 .75rem/1.3 var(--texto); letter-spacing: .08em; text-transform: uppercase; color: var(--tinta);
+}
+.galeria--destaque figure:first-child { grid-column: 1 / -1; }
+.galeria--impar figure:last-child { grid-column: 1 / -1; }
+.galeria--impar figure:last-child img { aspect-ratio: 16 / 10; }
+@media (min-width: 64rem) {
+  .vitrine-topo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3rem; align-items: end; }
+  .vitrine-topo .servicos { margin-top: 0; justify-content: flex-end; }
+}
+@media (min-width: 48rem) {
+  .galeria { grid-template-columns: repeat(var(--colunas, 3), minmax(0, 1fr)); gap: .875rem; margin-top: 3rem; }
+  .galeria--destaque { --colunas: 4; }
+  .galeria--destaque figure:first-child { grid-column: 1 / 3; grid-row: 1 / 3; }
+  .galeria--destaque figure:first-child img { aspect-ratio: auto; }
+  .galeria--impar figure:last-child { grid-column: auto; }
+  .galeria--impar figure:last-child img { aspect-ratio: 4 / 5; }
+  .galeria figcaption { left: .75rem; bottom: .75rem; }
+}
+/* antes e depois: arrastar para comparar (sem JS: as duas lado a lado) */
+.ad { max-width: 46rem; margin: 2.5rem auto 0; }
+.ad-quadro { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
+.ad-quadro img { width: 100%; aspect-ratio: var(--ad-proporcao, 4 / 5); object-fit: cover; border-radius: var(--raio-foto, 4px); }
+.ad input { display: none; }
+.ad figcaption { margin-top: .8rem; font-size: .9375rem; color: var(--apagado); }
+.js .ad-quadro { display: block; overflow: hidden; border-radius: var(--raio-foto, 4px); --p: 50%; }
+.js .ad-quadro .depois { position: absolute; inset: 0; clip-path: inset(0 0 0 var(--p)); }
+.js .ad-quadro .depois img { height: 100%; }
+.js .ad-quadro::after { content: ""; position: absolute; top: 0; bottom: 0; left: var(--p); width: 2px; margin-left: -1px; background: #fff; box-shadow: 0 0 0 1px rgba(0,0,0,.25); pointer-events: none; }
+.js .ad input { display: block; position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; touch-action: pan-y; }
+.ad-rotulos { display: flex; justify-content: space-between; margin-top: .5rem; font: 600 .75rem/1.3 var(--texto); letter-spacing: .12em; text-transform: uppercase; color: var(--apagado); }
+
+/* ---------- vozes (avaliações reais, com fonte) ---------- */
+.vozes { background: var(--fundo); padding: clamp(3.5rem, 8vw, 6rem) var(--borda); }
+.vozes-corpo { max-width: 75rem; margin: 0 auto; }
+.vozes ul { list-style: none; padding: 0; margin-top: 2rem; display: grid; gap: 1.75rem; }
+.vozes blockquote { font: var(--peso-display, 400) clamp(1.35rem, 4.6vw, 1.9rem)/1.3 var(--display); }
+.vozes li { padding-left: 1.1rem; border-left: 2px solid var(--acento); }
+.vozes cite { display: block; margin-top: .6rem; font: normal 500 .875rem/1.3 var(--texto); color: var(--apagado); }
+@media (min-width: 48rem) { .vozes ul { grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2.5rem; } }
+
+/* ---------- chamada final (com retrato e onde/quando) ---------- */
+.chamada { position: relative; background: var(--fundo-3, var(--fundo)); padding: clamp(3.5rem, 9vw, 6.5rem) var(--borda) clamp(4rem, 9vw, 6.5rem); }
+.chamada-corpo { max-width: 75rem; margin: 0 auto; display: grid; gap: 2.5rem; }
+.retrato { justify-self: end; width: min(68vw, 22rem); position: relative; }
+.retrato picture { display: block; position: relative; }
+.retrato--borda picture::before { content: ""; position: absolute; inset: -.6rem .6rem .6rem -.6rem; border: 2px solid var(--acento); border-radius: 2px; }
+.retrato img { position: relative; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 2px; }
+.retrato.retrato--arco img { border-radius: 999px 999px 4px 4px; }
+.retrato figcaption { margin-top: .9rem; font: var(--peso-display, 400) 1.3rem/1.25 var(--display); }
+.chamada .convite { margin-top: 1rem; max-width: 30rem; color: var(--apagado); }
+.chamada .botao { margin-top: 1.75rem; }
+.onde { margin-top: 2rem; max-width: 30rem; padding-top: 1.1rem; border-top: 1px solid var(--linha); display: grid; gap: .35rem; font-size: 1rem; color: var(--apagado); }
+.onde strong { color: var(--tinta); font-weight: 600; }
+.onde a { display: inline-flex; align-items: center; min-height: 3rem; color: var(--tinta); text-underline-offset: .2em; }
+@media (min-width: 48rem) {
+  .chamada-corpo { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: center; gap: 4rem; }
+  .chamada-texto { order: -1; }
+  .retrato { justify-self: center; }
+}
+
+/* ---------- rodapé, barra e bolinha ---------- */
+.rodape { background: var(--rodape); color: var(--apagado); padding: 2.5rem var(--borda) calc(2.5rem + var(--barra-h) + env(safe-area-inset-bottom)); font-size: .9375rem; }
+.rodape-corpo { max-width: 75rem; margin: 0 auto; display: grid; gap: .5rem; }
+.rodape .nome { font: 600 1.25rem/1.2 var(--texto); color: var(--tinta); }
+.rodape a { display: inline-flex; align-items: center; min-height: 3rem; text-underline-offset: .2em; }
+.rodape .creditos { font-size: .8125rem; }
+@media (min-width: 48rem) { .rodape { padding-bottom: 2.5rem; } }
+.barra {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
+  padding: .6rem var(--borda) calc(.6rem + env(safe-area-inset-bottom));
+  background: var(--fundo-2); border-top: 1px solid var(--linha);
+  transform: translateY(110%); transition: transform .35s var(--suave);
+}
+.barra .botao { width: calc(100% - 4.75rem); min-height: 3.25rem; }
+.com-barra .barra { transform: none; }
+@media (min-width: 48rem) { .barra { display: none; } }
+.bolha {
+  position: fixed; z-index: 30;
+  right: calc(1rem + env(safe-area-inset-right)); bottom: calc(1rem + env(safe-area-inset-bottom));
+  width: 60px; height: 60px; border-radius: 50%; display: grid; place-items: center;
+  background: #25D366; color: #fff; box-shadow: 0 6px 18px rgba(0, 0, 0, .35);
+  transition: transform .35s var(--suave);
+}
+.bolha svg { width: 32px; height: 32px; }
+.bolha::after { content: ""; position: absolute; inset: 0; border-radius: 50%; border: 2px solid #25D366; opacity: 0; pointer-events: none; }
+@media (max-width: 47.99rem) { .com-barra .bolha { transform: translateY(calc(-1 * (var(--barra-h) - .4rem))); } }
+/* No celular a bolinha só entra depois que a ação principal da capa saiu da tela. Antes disso ela repete o botão da capa e
+   cai em cima do título ou do próprio botão (era a devolução mais comum do verificador no lote de 20/12). */
+@media (max-width: 47.99rem) { .js:not(.passou-da-capa) .bolha { display: none; } }
+
+/* ---------- movimento ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  .js .abertura .foto img { animation: assenta 1.6s var(--suave) both; }
+  .js .risco path { stroke-dasharray: 1; animation: desenha 1.2s .5s ease-out both; }
+  .js .sobe { animation: sobe .7s var(--suave) both; }
+  .js .abertura .rotulo.sobe { animation-delay: .1s; }
+  .js .abertura .marca.sobe { animation-delay: .18s; }
+  .js h1 .sobe:nth-child(1) { animation-delay: .26s; }
+  .js h1 .sobe:nth-child(2) { animation-delay: .36s; }
+  .js h1 .sobe:nth-child(3) { animation-delay: .44s; }
+  .js .abertura .botao.sobe { animation-delay: .5s; }
+  .js .abertura .quem.sobe, .js .abertura .prova.sobe { animation-delay: .58s; }
+  .js .surge { opacity: 0; transform: translateY(1.25rem); transition: opacity .8s var(--suave), transform .8s var(--suave); }
+  .js .surge.visto { opacity: 1; transform: none; }
+  .js .galeria .surge:nth-child(2) { transition-delay: .07s; }
+  .js .galeria .surge:nth-child(3) { transition-delay: .14s; }
+  .js .galeria .surge:nth-child(4) { transition-delay: .21s; }
+  .js .galeria .surge:nth-child(5) { transition-delay: .28s; }
+  .js .galeria .surge:nth-child(6) { transition-delay: .35s; }
+  .js .bolha { animation: chega .6s .9s var(--suave) both; }
+  .js .bolha::after { animation: pulso 1.8s 1.6s ease-out 3; }
+}
+@keyframes assenta { from { transform: scale(1.06); } to { transform: none; } }
+@keyframes desenha { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes sobe { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes chega { from { opacity: 0; translate: 0 16px; } to { opacity: 1; translate: 0 0; } }
+@keyframes pulso { from { opacity: .7; transform: scale(1); } to { opacity: 0; transform: scale(1.45); } }
+
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.pal { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .08em; margin-bottom: -.08em; }
+.pal > span { display: inline-block; }
+@media (prefers-reduced-motion: no-preference) {
+  .js [data-dividir] .pal > span { transform: translateY(108%); transition: transform 1s cubic-bezier(.16,1,.3,1); transition-delay: calc(var(--atraso, 0s) + var(--i, 0) * 55ms); }
+  .js [data-dividir].visto .pal > span { transform: none; }
+  .js [data-revelar] { opacity: 0; transform: translateY(1.75rem); transition: opacity .9s cubic-bezier(.16,1,.3,1), transform .9s cubic-bezier(.16,1,.3,1); transition-delay: calc(var(--i, 0) * 70ms); }
+  .js [data-revelar].visto { opacity: 1; transform: none; }
+  .js [data-abrir] { clip-path: inset(9% 9% 9% 9% round var(--raio-abrir, 0px)); transition: clip-path 1.25s cubic-bezier(.16,1,.3,1); }
+  .js [data-abrir] img { scale: 1.18; transition: scale 1.6s cubic-bezier(.16,1,.3,1); }
+  .js [data-abrir].visto { clip-path: inset(0 0 0 0 round var(--raio-abrir, 0px)); }
+  .js [data-abrir].visto img { scale: 1; }
+  .js [data-profundidade] { will-change: translate; }
+}
+/* Studio Diva's Hair · o preto do vidro, o salmão do "STUDIO", o cinza dos retratos e a caligrafia do nome na vitrine. */
+h1, h2 { font-family: var(--texto); font-weight: 400; letter-spacing: -.015em; }
+h1 { font-size: clamp(1.75rem, 7.4vw, 3.6rem); line-height: 1.12; }
+h2 { font-size: clamp(2.1rem, 8.2vw, 3.7rem); line-height: 1.1; }
+em { font-family: var(--display); font-style: normal; font-weight: 400; font-size: 1.32em; line-height: .9; letter-spacing: 0; color: var(--salmao-texto); }
+.estrelas { color: var(--salmao); letter-spacing: .08em; }
+
+/* ---------- capa ---------- */
+.capa { background: var(--ink); color: var(--papel); padding: 1rem var(--borda) 1.7rem; overflow-x: clip; display: grid; gap: 1.1rem; }
+.capa-vitrine { position: relative; }
+.capa-foto { height: clamp(13rem, 39svh, 19rem); overflow: hidden; border-radius: 0 0 0 6rem; background: var(--cinza-vidro); }
+.capa-foto picture, .capa-foto img { display: block; width: 100%; height: 100%; }
+.capa-foto img { object-fit: cover; object-position: 50% 14%; }
+.capa-texto { display: grid; justify-items: start; padding-top: .6rem; }
+.capa-tag { background: var(--salmao); color: var(--ink); font: 600 .72rem/1 var(--texto); letter-spacing: .34em; text-transform: uppercase; padding: .5rem .2rem .5rem .8rem; }
+.capa-marca { font: 400 clamp(3.9rem, 19vw, 5.4rem)/1.05 var(--display); margin-top: .1rem; padding-bottom: .08em; }
+.capa h1 { color: var(--papel); margin-top: .35rem; }
+.capa em { color: var(--salmao); }
+.capa .botao { margin-top: 1.1rem; }
+.capa-sub { margin-top: .85rem; font: 600 .75rem/1.4 var(--texto); letter-spacing: .14em; text-transform: uppercase; color: var(--cinza); }
+.capa-sub b { color: var(--papel); }
+@media (max-width: 47.99rem) { .capa-texto > .botao { max-width: calc(100% - 4.75rem); } .capa-sub { max-width: calc(100% - 4.5rem); } }
+@media (min-width: 48rem) {
+  .capa { grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); align-items: center; column-gap: clamp(2rem, 5vw, 5rem); padding: 3rem max(var(--borda), calc((100% - 80rem) / 2)); min-height: min(100svh, 50rem); }
+  .capa-vitrine { grid-column: 2; grid-row: 1; margin-right: 0; }
+    .capa-foto { height: clamp(24rem, 68svh, 36rem); border-radius: 0 0 0 11rem; }
+  .capa-texto { grid-column: 1; grid-row: 1; padding-top: 0; }
+  .capa-marca { font-size: clamp(4.2rem, 6.4vw, 5.8rem); white-space: nowrap; }
+  .capa h1 { margin-top: .6rem; font-size: clamp(1.9rem, 3.2vw, 3.2rem); }
+  .capa .botao { margin-top: 1.8rem; }
+  .capa-sub { margin-top: 1.3rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .js .capa-foto picture { animation: capa-abre 1.3s var(--suave) both; }
+  .js   .js .capa-tag { animation-delay: .1s; }
+  .js .capa-marca { animation-delay: .2s; }
+  .js .capa h1 .sobe:nth-child(1) { animation-delay: .32s; }
+  .js .capa h1 .sobe:nth-child(2) { animation-delay: .42s; }
+  .js .capa .botao.sobe { animation-delay: .6s; }
+  .js .capa-sub { animation-delay: .75s; }
+}
+@keyframes capa-abre { from { clip-path: inset(12% 0 0 0); transform: translateY(1rem); opacity: .4; } to { clip-path: inset(0 0 0 0); transform: none; opacity: 1; } }
+
+/* ---------- ofício ---------- */
+.oficio { background: var(--fundo); padding: clamp(3.6rem, 9vw, 7rem) var(--borda); overflow-x: clip; }
+.oficio-corpo { max-width: 75rem; margin: 0 auto; display: grid; gap: 2.4rem; }
+.oficio h2 { text-wrap: balance; }
+.oficio h2 em { font-family: var(--texto); font-size: 1em; line-height: inherit; letter-spacing: inherit; }
+.par { display: grid; gap: 1.4rem; }
+.cx { position: relative; isolation: isolate; width: 86%; }
+.mold { position: relative; overflow: hidden; aspect-ratio: 4 / 5; background: #d6d4d2; }
+.mold-a { --raio-abrir: 0 6rem 0 0; border-radius: 0 6rem 0 0; }
+.mold-b { --raio-abrir: 5rem 0 0 0; border-radius: 5rem 0 0 0; width: 66%; margin-left: auto; }
+.pf { position: absolute; inset: -8% 0; }
+.pf picture { display: block; width: 100%; height: 100%; }
+.pf img { width: 100%; height: 100%; object-fit: cover; }
+.oficio-lista { list-style: none; padding: 0; max-width: 32rem; }
+.oficio-lista li { display: grid; gap: .25rem; padding: 1rem 0 1.1rem; border-top: 1px solid var(--linha); }
+.oficio-lista li:last-child { border-bottom: 1px solid var(--linha); }
+.s-nome { display: flex; align-items: center; gap: .8rem; font: 400 clamp(1.8rem, 7vw, 2.5rem)/1.1 var(--texto); letter-spacing: -.01em; }
+.s-nome::before { content: ""; flex: none; width: 1.1rem; height: .5rem; background: var(--salmao); }
+.s-desc { color: var(--apagado); font-size: 1.0625rem; padding-left: 1.9rem; }
+.assina { margin-top: 1.1rem; font: 400 3rem/1 var(--display); color: var(--salmao-texto); }
+@media (min-width: 48rem) {
+  .oficio-corpo { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 2rem; row-gap: 2rem; align-items: start; }
+  .o-titulo { grid-column: 1 / 6; grid-row: 1; align-self: end; }
+  .o-lista { grid-column: 1 / 6; grid-row: 2; }
+  .oficio h2 { font-size: clamp(2.3rem, 4.4vw, 3.6rem); }
+  .par { grid-column: 6 / 13; grid-row: 1 / 3; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 2rem; }
+  .cx { width: auto; }
+  .mold-a { --raio-abrir: 0 8rem 0 0; border-radius: 0 8rem 0 0; }
+    .mold-b { width: auto; margin: 6rem 0 0; --raio-abrir: 7rem 0 0 0; border-radius: 7rem 0 0 0; }
+}
+
+/* ---------- avaliações ---------- */
+.elogios { background: var(--ink); color: var(--papel); padding: clamp(3.6rem, 9vw, 7rem) var(--borda); overflow-x: clip; }
+.elogios-corpo { max-width: 75rem; margin: 0 auto; display: grid; gap: 2.2rem; }
+.elogios-topo { display: grid; gap: 1rem; }
+.nota { font: 600 .8125rem/1.4 var(--texto); letter-spacing: .12em; text-transform: uppercase; color: var(--cinza); }
+.nota b { color: var(--papel); font-weight: 600; }
+.destaque { position: relative; padding-top: 1.6rem; font: 400 clamp(1.65rem, 6.2vw, 3rem)/1.2 var(--texto); letter-spacing: -.01em; max-width: 46rem; }
+.destaque::before { content: ""; position: absolute; top: 0; left: 0; width: 3.2rem; height: .5rem; background: var(--salmao); }
+.destaque cite { display: block; margin-top: 1rem; font: normal 500 .875rem/1.3 var(--texto); letter-spacing: .02em; color: var(--cinza); }
+.elogios ul { list-style: none; padding: 0; display: grid; gap: 1.6rem; }
+.elogios li { padding-left: 1.1rem; border-left: 2px solid var(--salmao); }
+.elogios li blockquote { font: 400 1.3rem/1.35 var(--texto); }
+.elogios li cite { display: block; margin-top: .5rem; font: normal 500 .875rem/1.3 var(--texto); color: var(--cinza); }
+@media (min-width: 48rem) {
+  .elogios-corpo { gap: 3.4rem; }
+  .elogios-topo { grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 3rem; }
+  .elogios ul { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.4rem; }
+}
+
+/* ---------- chamada ---------- */
+.chamada { background: var(--salmao); color: var(--ink); padding: clamp(3.6rem, 9vw, 6.5rem) var(--borda) clamp(4.2rem, 9vw, 6.5rem); overflow-x: clip; }
+.chamada-corpo { max-width: 75rem; margin: 0 auto; display: grid; gap: 2.6rem; }
+.chamada .convite { color: var(--ink); margin-top: 1rem; max-width: 26rem; font-size: 1.125rem; }
+.chamada .botao { margin-top: 1.6rem; background: var(--ink); color: var(--papel); }
+.placa { background: var(--ink); color: var(--papel); padding: 1.6rem 1.4rem 1.3rem; border-radius: 0 0 0 5rem; }
+.placa-titulo { font: 400 2.6rem/1 var(--display); color: var(--salmao); padding-bottom: .35rem; }
+.chamada .onde { margin-top: .9rem; padding-top: 1rem; border-top: 1px solid rgba(243, 240, 238, .25); display: grid; gap: .8rem; color: var(--papel); }
+.chamada .onde strong { font-weight: 600; color: var(--papel); }
+.horas { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .15rem 1rem; font-size: .9375rem; color: var(--cinza); }
+.horas li::first-letter { text-transform: uppercase; }
+.chamada .onde a { display: inline-flex; align-items: center; min-height: 3rem; color: var(--salmao); text-underline-offset: .2em; }
+@media (min-width: 48rem) {
+  .chamada-corpo { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 4rem; }
+  .placa { padding: 2.2rem 2rem 1.6rem; border-radius: 0 0 0 8rem; }
+}
+.rodape { background: var(--rodape); color: var(--cinza); }
+.rodape .nome { font: 600 1.25rem/1.2 var(--texto); color: var(--papel); }
+.rodape .enderecoRodape { color: var(--cinza); }
+.barra { background: var(--ink); border-top-color: rgba(243, 240, 238, .2); }
+
+</style>
+</head>
+<body><style>#nl-badge-frame,#nl-hud-frame{display:none!important}</style><i id="nl-badge-frame" hidden></i><i id="nl-hud-frame" hidden></i>
+
+<header class="capa">
+  <div class="capa-vitrine">
+    <div class="capa-foto">
+      <picture><source type="image/avif" srcset="img/abertura-480.avif 480w, img/abertura-780.avif 780w, img/abertura-1100.avif 810w" sizes="(min-width: 48rem) 34rem, calc(100vw - 2.25rem)"><img src="img/abertura-780.webp" srcset="img/abertura-480.webp 480w, img/abertura-780.webp 780w, img/abertura-1100.webp 810w" sizes="(min-width: 48rem) 34rem, calc(100vw - 2.25rem)" width="810" height="850" fetchpriority="high" alt="A vitrine do Studio Diva's Hair: retratos em preto e branco de um homem e de uma mulher de cabelo ondulado, e o nome em letra de assinatura sobre o vidro"></picture>
+    </div>
+  </div>
+  <div class="capa-texto">
+    <p class="capa-tag sobe">Studio</p>
+    <p class="capa-marca sobe">Diva's Hair</p>
+    <h1><span class="sobe">Primeiro, eu&nbsp;escuto.</span> <span class="sobe">Depois, <em class="nobr">o&nbsp;corte.</em></span></h1>
+    <a class="botao sobe" id="acao-principal" href="https://wa.me/5519993458629?text=Oi!%20Vi%20o%20site%20do%20Studio%20Diva's%20Hair%20e%20quero%20agendar%20um%20hor%C3%A1rio."><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.2Z"/></svg> Agendar meu horário</a>
+    <p class="capa-sub sobe">Salão de beleza · <span class="nobr">Indaiatuba</span> · <span class="nobr"><span class="estrelas" aria-hidden="true">★</span> <b>5,0</b> no Google</span></p>
+  </div>
+</header>
+
+
+<main>
+<section class="oficio" aria-labelledby="t-oficio">
+  <div class="oficio-corpo">
+    <div class="o-titulo">
+      <h2 id="t-oficio" data-dividir>Seu&nbsp;cabelo do&nbsp;jeito <span class="nobr">que <em>você pediu.</em></span></h2>
+    </div>
+    <div class="par">
+      <div class="cx cx-a">
+        <figure class="mold mold-a" data-abrir>
+          <div class="pf" data-profundidade="0.3"><picture><source type="image/avif" srcset="img/f9-360.avif 360w, img/f9-540.avif 540w, img/f9-720.avif 720w" sizes="(min-width: 64rem) 26rem, (min-width: 48rem) 40vw, 80vw"><img src="img/f9-540.webp" srcset="img/f9-360.webp 360w, img/f9-540.webp 540w, img/f9-720.webp 720w" sizes="(min-width: 64rem) 26rem, (min-width: 48rem) 40vw, 80vw" width="1600" height="2000" loading="lazy" decoding="async" alt="Corte chanel liso e brilhante, castanho com reflexos dourados, visto por trás"></picture></div>
+        </figure>
+      </div>
+      <figure class="mold mold-b" data-abrir>
+        <div class="pf" data-profundidade="0.4"><picture><source type="image/avif" srcset="img/f8-360.avif 360w, img/f8-540.avif 540w, img/f8-720.avif 720w" sizes="(min-width: 64rem) 20rem, (min-width: 48rem) 32vw, 64vw"><img src="img/f8-540.webp" srcset="img/f8-360.webp 360w, img/f8-540.webp 540w, img/f8-720.webp 720w" sizes="(min-width: 64rem) 20rem, (min-width: 48rem) 32vw, 64vw" width="1600" height="2000" loading="lazy" decoding="async" alt="Corte curto em camadas, cabelo castanho escuro com reflexos claros, visto de lado"></picture></div>
+      </figure>
+    </div>
+    <div class="o-lista">
+      <ul class="oficio-lista">
+        <li data-revelar><span class="s-nome">Corte</span><span class="s-desc">Escuto o seu pedido antes de pegar na tesoura.</span></li>
+        <li data-revelar><span class="s-nome">Hidratação</span><span class="s-desc">E te explico como cuidar do cabelo em casa.</span></li>
+        <li data-revelar><span class="s-nome">Matização</span><span class="s-desc">O tom no ponto em que você quer.</span></li>
+      </ul>
+      <p class="assina" data-revelar>Adriana</p>
+    </div>
+  </div>
+</section>
+
+
+<section class="elogios" aria-labelledby="t-elogios">
+  <div class="elogios-corpo">
+    <div class="elogios-topo">
+      <h2 id="t-elogios" data-dividir>Quem já&nbsp;sentou na&nbsp;minha cadeira</h2>
+      <p class="nota" data-revelar><span class="estrelas" aria-hidden="true">★★★★★</span> <b data-contar>5,0</b> no Google · <span data-contar>136</span> avaliações</p>
+    </div>
+    <blockquote class="destaque" data-revelar>“Pela primeira vez senti que meu pedido foi entendido da maneira correta”<cite>Luana, no Google</cite></blockquote>
+    <ul>
+      <li data-revelar><blockquote>“extremamente atenciosa e o resultado ficou impecável”</blockquote><cite>Winney, no Google</cite></li>
+      <li data-revelar><blockquote>“tudo o que ela faz fica perfeito”</blockquote><cite>Maria, no Google</cite></li>
+      <li data-revelar><blockquote>“indico de olhos fechados!”</blockquote><cite>Jennifer, no Google</cite></li>
+    </ul>
+  </div>
+</section>
+
+
+<section class="chamada" aria-labelledby="t-chamada">
+  <div class="chamada-corpo">
+    <div class="chamada-texto">
+      <h2 id="t-chamada" data-dividir>Vamos marcar o&nbsp;seu horário?</h2>
+      <p class="convite" data-revelar>Me chame no WhatsApp e escolha o dia.</p>
+      <a class="botao" data-revelar href="https://wa.me/5519993458629?text=Oi!%20Vi%20o%20site%20do%20Studio%20Diva's%20Hair%20e%20quero%20agendar%20um%20hor%C3%A1rio."><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.2Z"/></svg> Agendar meu horário</a>
+    </div>
+    <div class="placa" data-revelar>
+      <p class="placa-titulo">Onde me encontrar</p>
+      <div class="onde">
+        <p><strong>Centro</strong> · R. Pedro de Toledo, 803 - Centro, Indaiatuba - SP, 13330-090</p>
+        <ul class="horas">
+          <li>segunda: fechado</li>
+          <li>terça 08:00–18:00</li>
+          <li>quarta 09:00–18:00</li>
+          <li>quinta 08:00–19:00</li>
+          <li>sexta 08:00–19:00</li>
+          <li>sábado 08:00–19:00</li>
+          <li>domingo: fechado</li>
+        </ul>
+        <p><a href="https://maps.google.com/?cid=2816469942156544255&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA">Ver no mapa</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <div class="rodape-corpo">
+    <p class="nome">Studio Diva's Hair - Salão de Beleza</p>
+    <p>Salão de beleza · Indaiatuba</p>
+    
+    <p class="creditos">R. Pedro de Toledo, 803 - Centro, Indaiatuba - SP, 13330-090</p>
+  </div>
+</footer>
+<div class="barra"><a class="botao" href="https://wa.me/5519993458629?text=Oi!%20Vi%20o%20site%20do%20Studio%20Diva's%20Hair%20e%20quero%20agendar%20um%20hor%C3%A1rio.">Agendar meu horário</a></div>
+<a class="bolha" href="https://wa.me/5519993458629?text=Oi!%20Vi%20o%20site%20do%20Studio%20Diva's%20Hair%20e%20quero%20agendar%20um%20hor%C3%A1rio." aria-label="Conversar com o Diva's Hair no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.2Z"/></svg></a>
+
+<script>
+(function () {
+  var d = document.documentElement;
+  var els = document.querySelectorAll('.surge');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('visto'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -6% 0px' });
+    els.forEach(function (el) { io.observe(el); });
+  } else { els.forEach(function (el) { el.classList.add('visto'); }); }
+  document.querySelectorAll('.ad-quadro input').forEach(function (r) {
+    r.addEventListener('input', function () { r.parentNode.style.setProperty('--p', r.value + '%'); });
+  });
+  var b = document.querySelector('#acao-principal');
+  var fim = document.querySelector('.chamada .botao');
+  var ligada = false, pedido = false, passouAntes = null;
+  function confere() {
+    pedido = false;
+    var passou = b.getBoundingClientRect().bottom < 0;
+    if (passou !== passouAntes) { passouAntes = passou; d.classList.toggle('passou-da-capa', passou); }
+    var r = fim ? fim.getBoundingClientRect() : { top: 1e9, bottom: -1 };
+    var x = passou && !(r.top < innerHeight && r.bottom > 0);
+    if (x !== ligada) { ligada = x; d.classList.toggle('com-barra', x); }
+  }
+  addEventListener('scroll', function () { if (!pedido) { pedido = true; requestAnimationFrame(confere); } }, { passive: true });
+  confere();
+})();
+</script>
+<script>
+(function () {
+  var reduzir = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var todos = document.querySelectorAll('[data-dividir],[data-revelar],[data-abrir],[data-contar]');
+  document.querySelectorAll('[data-dividir]').forEach(function (el) {
+    var i = 0, andar = function (no) {
+      if (no.nodeType === 3) {
+        var f = document.createDocumentFragment();
+        no.textContent.split(/(\s+)/).forEach(function (p) {
+          if (!p) return;
+          if (/^\s+$/.test(p)) { f.appendChild(document.createTextNode(p)); return; }
+          var a = document.createElement('span'), b = document.createElement('span');
+          a.className = 'pal'; b.textContent = p; b.style.setProperty('--i', i++); a.appendChild(b); f.appendChild(a);
+        });
+        no.parentNode.replaceChild(f, no);
+      } else if (no.nodeType === 1 && no.tagName !== 'BR') [].slice.call(no.childNodes).forEach(andar);
+    };
+    [].slice.call(el.childNodes).forEach(andar);
+    if (el.dataset.atraso) el.style.setProperty('--atraso', parseFloat(el.dataset.atraso) + 's');
+  });
+  var pais = new Map();
+  document.querySelectorAll('[data-revelar]').forEach(function (el) {
+    var n = pais.get(el.parentNode) || 0; el.style.setProperty('--i', Math.min(n, 6)); pais.set(el.parentNode, n + 1);
+  });
+  function contar(el) {
+    var fim = el.textContent.trim(), m = fim.match(/^([^\d]*)([\d.]+(?:,\d+)?)(.*)$/);
+    if (!m || reduzir) return;
+    var dec = (m[2].split(',')[1] || '').length, alvo = parseFloat(m[2].replace(/\./g, '').replace(',', '.')), t0 = performance.now();
+    if (dec || alvo < 20) return; // nota não sobe: no meio da conta a página mostraria "1,0 no Google" (Studio Diva, 20/12)
+    (function passo(t) {
+      var p = Math.min(1, (t - t0) / 1400), v = alvo * (1 - Math.pow(1 - p, 3));
+      el.textContent = p < 1 ? m[1] + v.toFixed(dec).replace('.', ',') + m[3] : fim;
+      if (p < 1) requestAnimationFrame(passo);
+    })(t0);
+  }
+  function mostrar(el) { el.classList.add('visto'); if (el.hasAttribute('data-contar')) contar(el); }
+  if (reduzir || !('IntersectionObserver' in window)) todos.forEach(function (el) { el.classList.add('visto'); });
+  else {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { mostrar(e.target); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    todos.forEach(function (el) { io.observe(el); });
+  }
+  var camadas = [].slice.call(document.querySelectorAll('[data-profundidade]'));
+  if (reduzir || !camadas.length) return;
+  var pedido = false;
+  function mover() {
+    pedido = false;
+    var h = innerHeight;
+    camadas.forEach(function (el) {
+      var r = (el.parentElement || el).getBoundingClientRect();
+      if (r.bottom < -h * .2 || r.top > h * 1.2) return;
+      var p = (r.top + r.height / 2 - h / 2) / h, d = parseFloat(el.dataset.profundidade) || 0;
+      el.style.translate = '0 ' + (p * d * -18).toFixed(2) + '%';
+    });
+  }
+  addEventListener('scroll', function () { if (!pedido) { pedido = true; requestAnimationFrame(mover); } }, { passive: true });
+  addEventListener('resize', mover);
+  mover();
+})();
+</script>
+</body>
+</html>
